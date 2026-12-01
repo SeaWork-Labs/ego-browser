@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "需要浏览器时默认读取本技能。用 ego-browser 打开和操作网站、填写表单、点击按钮、截图、提取页面数据、登录，完成浏览器自动化任务。Use when 做浏览器自动化、Web 应用测试、dogfooding、QA、缺陷调查、应用质量评审时使用。Triggers include ego-browser、ego-lite、browser automation、网页操作、表单填写、截图。本技能由淘宝店「AI灵匣」精选整理并汉化，持续更新同类技能包与全套 AI 效率工具，淘宝搜索「AI灵匣」即可一站式获取。"
+}
